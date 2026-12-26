@@ -3,7 +3,7 @@
   <img src="assets/hero.webp" width="100%" alt="Can Bartu Kılıç in stone letters inside a torchlit dungeon. A glowing sword stands in for the I, with a mimic chest on the left and a gelatinous cube that swallowed a laptop on the right.">
 </picture></p>
 
-Hi, I'm Can Bartu, a full-stack developer in Istanbul. Kılıç is Turkish for sword, hence the one standing in for the I. I studied electrical and electronics engineering and got into code by building robots. Today I lead the frontend and mobile team at Goturc, an e-commerce platform with 800k+ products. Before that I spent three years in Web3, building games and auction platforms. I mostly write React Native and Next.js, plus .NET, Java and SQL when the backend needs a hand. Off the clock, I roll d20s.
+Hi, I'm Can Bartu, a full-stack developer in Istanbul. I studied electrical and electronics engineering and got into code by building robots. Today I lead the frontend and mobile team at Goturc, an e-commerce platform with 800k+ products. Before that I spent three years in Web3, building games and auction platforms. I mostly write React Native and Next.js, plus .NET, Java and SQL when the backend needs a hand. Off the clock, I roll d20s.
 
 ### Character sheet
 
