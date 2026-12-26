@@ -1,141 +1,68 @@
-<h3 align="center">
-  Welcome to SenatorMaul's profile!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
-<p align="center">
-  <a href="https://github.com/CodeWhiteWeb/CodeWhiteWeb">
-    <img src="https://readme-typing-svg.herokuapp.com?color=%2336BCF7&center=true&vCenter=true&lines=Hi+%2C+welcome+to+my+Github+page;I+am+Can+Bartu+Kılıç;Frontend+Dev;App+Dev;Crypto+Lover+%3C3" />
-  </a>
-</p>
+<p align="center"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp">
+  <img src="assets/hero.webp" width="100%" alt="Can Bartu Kılıç in stone letters inside a torchlit dungeon. A glowing sword stands in for the I, with a mimic chest on the left and a gelatinous cube that swallowed a laptop on the right.">
+</picture></p>
 
----
+Hi, I'm Can Bartu, a full-stack developer in Istanbul. Kılıç is Turkish for sword, hence the one standing in for the I. I studied electrical and electronics engineering and got into code by building robots. Today I lead the frontend and mobile team at Goturc, an e-commerce platform with 800k+ products. Before that I spent three years in Web3, building games and auction platforms. I mostly write React Native and Next.js, plus .NET, Java and SQL when the backend needs a hand. Off the clock, I roll d20s.
 
-<div align="center">
+### Character sheet
 
-  <p align="left">
-    <img
-      src="https://komarev.com/ghpvc/?username=cbartuk&label=Profile%20views&color=0e75b6&style=flat" 
-      alt="senatormaul"
-    />
-  </p>
+<p align="center"><picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="assets/sheet-mobile-still.webp">
+  <source media="(max-width: 640px)" srcset="assets/sheet-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sheet-still.webp">
+  <img src="assets/sheet.webp" width="100%" alt="Character sheet next to a miniature knight whose shield reads &lt;/&gt;. Class: full-stack developer, team lead. Home city: Istanbul. Background: electronics engineer, robot builder. Languages: C#, TypeScript, Java, Python, SQL. Strength 8, dexterity 13, constitution 14, intelligence 15, wisdom 12, charisma 10.">
+</picture></p>
 
-  <p align="left">
-    <a href="https://twitter.com/SenatorMaul" target="blank">
-      <img
-        src="https://img.shields.io/twitter/follow/SenatorMaul?logo=twitter&style=for-the-badge" 
-        alt="senatormaul"
-      />
-    </a>
-  </p>
+### Campaign log
 
-  <picture align="right">
-    <img
-      align="right"
-      height="300"
-      width="300"
-      alt="GIF"
-      src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExeWprMW81ZGsxcHp5NG5iZGVhNTZhM3MwNnE5b3UzMGlnNGF5bmR2NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/mABVVMBLRllLPiMYnZ/giphy.gif"
-    >
-  </picture>
+<p align="center"><picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="assets/board-mobile-still.webp">
+  <source media="(max-width: 640px)" srcset="assets/board-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/board-still.webp">
+  <img src="assets/board.webp" width="100%" alt="A notice board with five parchments and a raven on top. Goturc, frontend and mobile team lead, March 2025 to now: leads two React Native apps and the web platform of a store with 800k+ products. Atlas Space, frontend engineer, December 2024 to March 2025: 9 retro games on Telegram, with TON wallets and prizes. Mindstone, frontend engineer, February 2023 to September 2024: led the frontend of Boomland, 500k+ active players. ScoutHub, frontend developer, June 2022 to March 2023: accessible React app for a sports NFT game. BiLira, blockchain researcher, January to June 2022: wrote Blockchain 101, spoke at universities.">
+</picture></p>
 
-  <!-- https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif-->
+The long version is in [my CV](Can-Bartu-Kilic-CV.pdf).
 
-  <h1>About Me 🚀</h1>
+### Stack
 
-- 🔭 I’m currently working at <a href="https://distronia.com/" target="_blank">Distronia</a> as a FrontEnd Engineer.<br>
-- 🌱 I’m currently Working on Frontend (ReactJS, VueJS, React Native)<br>
-- 🤝 I’m available for freelancing.<br>
-- 🌱 I’m currently learning Flutter<br>
-- 📫 How to reach me **devbartukilic@gmail.com**
+<p align="center"><picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="assets/stack-mobile-still.webp">
+  <source media="(max-width: 640px)" srcset="assets/stack-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/stack-still.webp">
+  <img src="assets/stack.webp" width="100%" alt="Tech stack drawn as a keyboard. Frontend: React, Next.js, Vue.js, TypeScript, JavaScript, Tailwind, Redux, Sass, CSS, shadcn/ui. Backend: .NET, C#, Java, Node.js, Express, Python, FastAPI, RabbitMQ, JWT. Data: SQL Server, PostgreSQL, MongoDB, Redis, Elasticsearch, Firebase, Qdrant, Sanity. Mobile: React Native, Expo, Android, Kotlin. Cloud: Docker, AWS, Azure, Cloudflare, GitHub Actions. Web3: TON, Ethers. Also Git, Linux, Nginx, OpenTelemetry, PyTorch and Figma.">
+</picture></p>
 
-  <div align="center">
-  <!-- GitHub Stats & Top Langs -->
-  <a href="https://github.com/cbartuk/">
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=cbartuk&show_icons=true&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40"
-      width="400"
-      alt="GitHub Stats"
-    />
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs?username=cbartuk&show_icons=true&locale=en&layout=compact&line_height=20&title_color=7A7ADB&icon_color=2234AE&text_color=D3D3D3&bg_color=0,000000,130F40"
-      width="375"
-      alt="Top Languages"
-    />
-    <img
-    src="https://github-profile-trophy.vercel.app/?username=cbartuk&theme=radical&no-frame=true&column=2"
-    width="375"
-    height="300"
-    alt="GitHub Trophies"
-  />
-<!-- <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=cbartuk&theme=react-dark"
-    width="300"
-    alt="GitHub Activity Graph"
-  /> -->
-  </a>
-</div>
-
-</div>
-
----
-
-# 💻Tech Stack <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width="32px">
-
-![Reactjs](https://img.shields.io/badge/react_JS-0078D7.svg?style=for-the-badge&logo=react&logoColor=white)
-![VueJS](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Tailwind CSS](https://img.shields.io/badge/tailwindcss-00bcff?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
-![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-![Sanity.io](https://img.shields.io/badge/sanity-%23f36458.svg?style=for-the-badge&logo=sanity)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
-![Chakra](https://img.shields.io/badge/chakra_UI-%234ED1C5.svg?style=for-the-badge&logo=chakraui&logoColor=white)
-![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next_JS-black?style=for-the-badge&logo=next.js&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Pug](https://img.shields.io/badge/Pug-FFF?style=for-the-badge&logo=pug&logoColor=A86454)
-![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%232f5e8d.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/aws-ffe3c3?style=for-the-badge&logo=amazon&logoColor=black)
-![ShadCN UI](https://img.shields.io/badge/Shadcn%20UI-black?style=for-the-badge&logo=shadcnui&logoColor=white)
-
-<h3 align="center" action="mailto:devbartukilic@gmail.com">
-  <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px;" />
-  Connect with me 🤝
-</h3>
+### Quest log
 
 <p align="center">
- <div align="center" class="icons-social" style="margin-left: 10px;">
-    <a style="margin-left: 10px;" target="_blank" href="https://www.linkedin.com/in/cbartuk/">
-      <img src="https://img.icons8.com/doodle/40/000000/linkedin--v2.png">
-    </a>
-    <a style="margin-left: 10px;" target="_blank" href="https://github.com/cbartuk">
-      <img src="https://img.icons8.com/doodle/40/000000/github--v1.png">
-    </a>
-    <a style="margin-left: 10px;" target="_blank" href="https://stackoverflow.com/users/17040882/can-bartu-k%c4%b1l%c4%b1%c3%a7">
-      <img src="https://img.icons8.com/external-tal-revivo-color-tal-revivo/40/000000/external-stack-overflow-is-a-question-and-answer-site-for-professional-logo-color-tal-revivo.png">
-    </a>
-    <a style="margin-left: 10px;" target="_blank" href="https://www.instagram.com/cbartuk/">
-      <img src="https://img.icons8.com/doodle/40/000000/instagram-new--v2.png">
-    </a>
-    <a style="margin-left: 10px;" target="_blank" href="https://twitter.com/SenatorMaul">
-      <img src="https://img.icons8.com/doodle/1x/twitter-squared--v2.png">
-    </a>
-    <a style="margin-left: 5px;" target="_blank" href="/Can-Bartu-Kılıç-September.pdf">
-      <img src="https://img.icons8.com/?size=50&id=Ihw7rsNxtanQ&format=png&color=000000">
-    </a>
-  </div>
+  <a href="https://github.com/cbartuk/ai-orchestrator"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/quest-ai-orchestrator-still.webp"><img src="assets/quest-ai-orchestrator.webp" width="408" alt="ai-orchestrator: runs Codex as the reviewer and Claude Code as the developer, from roadmap to release. Two golems toss a glowing crystal to each other."></picture></a>
+  <a href="https://github.com/cbartuk/haydar-ai"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/quest-haydar-ai-still.webp"><img src="assets/quest-haydar-ai.webp" width="408" alt="haydar-ai: a local, voice-controlled assistant inspired by J.A.R.V.I.S. A crystal ball with a voice wave inside."></picture></a>
+  <a href="https://github.com/cbartuk/cbartuk.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/quest-cbartuk-com-still.webp"><img src="assets/quest-cbartuk-com.webp" width="408" alt="cbartuk.com: my portfolio, built with Next.js, Framer Motion and Sanity. A spellbook with interface panels rising from its pages."></picture></a>
+  <a href="https://github.com/cbartuk/eteration-e-commerce"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/quest-e-commerce-still.webp"><img src="assets/quest-e-commerce.webp" width="408" alt="eteration-e-commerce: a Next.js store with product filters, search and a Redux cart. A potion shop where bottles hop into a crate."></picture></a>
 </p>
+
+### Skill checks
+
+<p align="center"><picture>
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="assets/d20-mobile-still.webp">
+  <source media="(max-width: 640px)" srcset="assets/d20-mobile.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/d20-still.webp">
+  <img src="assets/d20.webp" width="100%" alt="A d20 rolling skill checks. Center the div, DC 10: 14, success. Estimate the ticket, DC 15: natural 1, two days became two weeks. Deploy on Friday, DC 18: natural 20, nobody got paged.">
+</picture></p>
+
+### Contact
+
+<p align="center">
+  <a href="mailto:devbartukilic@gmail.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/potion-mail-still.webp"><img src="assets/potion-mail.webp" width="112" alt="Email"></picture></a>
+  <a href="https://www.linkedin.com/in/cbartuk/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/potion-linkedin-still.webp"><img src="assets/potion-linkedin.webp" width="112" alt="LinkedIn"></picture></a>
+  <a href="https://x.com/SenatorMaul"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/potion-x-still.webp"><img src="assets/potion-x.webp" width="112" alt="X"></picture></a>
+  <a href="https://stackoverflow.com/users/17040882"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/potion-stackoverflow-still.webp"><img src="assets/potion-stackoverflow.webp" width="112" alt="Stack Overflow"></picture></a>
+  <a href="https://www.instagram.com/cbartuk/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/potion-instagram-still.webp"><img src="assets/potion-instagram.webp" width="112" alt="Instagram"></picture></a>
+</p>
+
+<p align="center"><picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/dragon-still.webp">
+  <img src="assets/dragon.webp" width="100%" alt="A teal dragon asleep on a pile of gold coins. Every few seconds it opens one eye to check on its hoard.">
+</picture></p>
